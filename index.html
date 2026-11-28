@@ -11,9 +11,9 @@
     <title>أنا مسلم | تطبيق الأذان، القرآن، والأذكار الشامل - Ana Muslim App</title>
     <meta name="title" content="أنا مسلم | تطبيق الأذان، القرآن، والأذكار الشامل - Ana Muslim App">
     <meta name="description"
-        content="تطبيق أنا مسلم (Ana Muslim) v1.0.7 - متوفر للآيفون (IPA)، الأندرويد (APK)، الويندوز (PC)، وموقع الويب (PWA). رفيقك الشامل: قرآن كريم، مواقيت الصلاة والأذان، أذكار الصباح والمساء، والقبلة.">
+        content="تطبيق أنا مسلم (Ana Muslim) v1.0.9 - متوفر للآيفون (IPA)، الأندرويد (APK)، الويندوز (PC)، وموقع الويب (PWA). رفيقك الشامل: قرآن كريم، مواقيت الصلاة والأذان، أذكار الصباح والمساء، والقبلة.">
     <meta name="keywords"
-        content="تطبيق أنا مسلم, Ana Muslim, iOS IPA, آيفون 1.0.7, Sideloadly, القرآن الكريم, مواقيت الصلاة, أذكار, اتجاه القبلة, الأذان, التقويم الهجري, تطبيق كمبيوتر, تطبيق ويب, Muslim App">
+        content="تطبيق أنا مسلم, Ana Muslim, iOS IPA, آيفون 1.0.9, Sideloadly, القرآن الكريم, مواقيت الصلاة, أذكار, اتجاه القبلة, الأذان, التقويم الهجري, تطبيق كمبيوتر, تطبيق ويب, Muslim App">
     <meta name="robots" content="index, follow">
     <meta name="language" content="Arabic">
     <meta name="author" content="Ana Muslim Team">
@@ -22,7 +22,7 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://anamuslim.eu/">
-    <meta property="og:title" content="أنا مسلم | التحديث الجديد 1.0.7 متوفر الآن لجميع المنصات">
+    <meta property="og:title" content="أنا مسلم | التحديث الجديد 1.0.9 متوفر الآن لجميع المنصات">
     <meta property="og:description"
         content="أفضل تطبيق إسلامي شامل: قرآن كريم، أذكار، ومواقيت الصلاة. متوفر للآيفون، الأندرويد، الكمبيوتر، والويب.">
     <meta property="og:image" content="https://anamuslim.eu/assets/social_image.png">
@@ -32,7 +32,7 @@
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://anamuslim.eu/">
-    <meta property="twitter:title" content="أنا مسلم | التحديث الجديد 1.0.7 متوفر الآن لجميع المنصات">
+    <meta property="twitter:title" content="أنا مسلم | التحديث الجديد 1.0.9 متوفر الآن لجميع المنصات">
     <meta property="twitter:description"
         content="أفضل تطبيق إسلامي شامل: قرآن كريم، أذكار، ومواقيت الصلاة. متوفر للآيفون، الأندرويد، الكمبيوتر، والويب.">
     <meta property="twitter:image" content="https://anamuslim.eu/assets/social_image.png">
@@ -61,24 +61,6 @@
 
 <body>
 
-    <!-- Film Grain Texture -->
-    <div class="grain-overlay"></div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" data-cursor-dot></div>
-    <div class="cursor-outline" data-cursor-outline></div>
-
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="loader-content">
-            <div class="loader-icon"><i class="fas fa-mosque"></i></div>
-            <div class="loader-bar">
-                <div class="progress"></div>
-            </div>
-            <p style="margin-top:10px; opacity:0.7; font-size:0.9rem;">جاري تحميل التجربة الكاملة v1.0.7...</p>
-        </div>
-    </div>
-
     <!-- Aurora Background -->
     <div class="aurora-container">
         <div class="aurora-blob blob-1"></div>
@@ -86,15 +68,12 @@
         <div class="aurora-blob blob-3"></div>
     </div>
 
-    <!-- Interactive Canvas Background -->
-    <canvas id="bg-canvas"></canvas>
-
-    <!-- Top Announcement Banner for New Update 1.0.7 -->
+    <!-- Top Announcement Banner for New Update 1.0.9 -->
     <div class="top-announcement-bar" id="announcement-bar">
         <div class="container announcement-content">
-            <div class="announcement-badge"><i class="fas fa-sparkles"></i> <span data-i18n="top_announcement_badge">✨ تحديث جديد v1.0.7</span></div>
+            <div class="announcement-badge"><i class="fas fa-sparkles"></i> <span data-i18n="top_announcement_badge">✨ تحديث جديد v1.0.9</span></div>
             <p class="announcement-text" data-i18n="top_announcement_text">
-                🎉 تم إطلاق التحديث 1.0.7! متوفر الآن للآيفون (IPA)، الأندرويد، الكمبيوتر (Windows)، وموقع الويب المباشر بكامل الميزات والأذان.
+                🎉 تم إطلاق التحديث 1.0.9! أصوات أذان حقيقية، متابع الختمة اليومية، تحميل السور بدون إنترنت، واجهة سطح مكتب سريعة للويندوز، ومساعد ذكي مطوّر!
             </p>
             <div class="announcement-buttons">
                 <button class="btn btn-gold btn-xs glow-gold" onclick="openIosModal(event)">
@@ -118,7 +97,7 @@
                 <div class="logo-icon"><i class="fas fa-mosque"></i></div>
                 <div class="logo-text">
                     <h1 data-i18n="app_name">أنا مسلم</h1>
-                    <span data-i18n="app_subtitle">Ana Muslim v1.0.7</span>
+                    <span data-i18n="app_subtitle">Ana Muslim v1.0.9</span>
                 </div>
             </div>
 
@@ -149,7 +128,7 @@
             <div class="mobile-menu-header">
                 <div class="logo">
                     <div class="logo-icon"><i class="fas fa-mosque"></i></div>
-                    <span class="mobile-logo-text" data-i18n="app_subtitle">أنا مسلم v1.0.7</span>
+                    <span class="mobile-logo-text" data-i18n="app_subtitle">أنا مسلم v1.0.9</span>
                 </div>
                 <button class="close-menu-btn"><i class="fas fa-times"></i></button>
             </div>
@@ -168,17 +147,17 @@
     <section class="hero" id="hero">
         <div class="container hero-container">
             <div class="hero-content reveal-text">
-                <span class="badge fade-in-up" data-i18n="hero_badge">✨ التحديث الجديد v1.0.7 | آيفون IPA، كمبيوتر، أندرويد، وويب!</span>
+                <span class="badge fade-in-up" data-i18n="hero_badge">✨ التحديث الجديد v1.0.9 | آيفون IPA، كمبيوتر، أندرويد، وويب!</span>
                 <h1 class="hero-title fade-in-up delay-100" data-i18n="hero_title">رفيقك اليومي <br> <span
                         class="gradient-text">في العبادة
                         والحياة</span></h1>
-                <p class="hero-desc fade-in-up delay-200" data-i18n="hero_desc">اكتشف تجربة إسلامية متكاملة تجمع بين الجمال والسهولة. متوفر الآن بنسخة الآيفون (IPA 1.0.7)، الأندرويد، الويندوز للكمبيوتر، وتطبيق الويب المباشر بكامل الميزات والأذان.</p>
+                <p class="hero-desc fade-in-up delay-200" data-i18n="hero_desc">اكتشف تجربة إسلامية متكاملة تجمع بين الجمال والسهولة. متوفر الآن بنسخة الآيفون (IPA 1.0.9)، الأندرويد، الويندوز للكمبيوتر، وتطبيق الويب المباشر بكامل الميزات والأذان.</p>
                 
                 <!-- Hero Action Buttons Multi-Platform -->
                 <div class="hero-buttons fade-in-up delay-300">
                     <a href="https://github.com/mustafaalhaj/-/actions/runs/30224127548" target="_blank"
                         class="btn btn-gold btn-lg glow-gold" onclick="openIosModal(event)">
-                        <i class="fab fa-apple"></i> <span data-i18n="btn_hero_ios">نسخة الآيفون (iOS IPA 1.0.7)</span>
+                        <i class="fab fa-apple"></i> <span data-i18n="btn_hero_ios">نسخة الآيفون (iOS IPA 1.0.9)</span>
                     </a>
                     <a href="https://com-alhajmustafaana-anamuslim.ar.uptodown.com/android" target="_blank"
                         class="btn btn-primary btn-lg glow-effect">
@@ -229,16 +208,16 @@
                 <div class="feature-card glass reveal delay-100" data-tilt>
                     <div class="card-glow"></div>
                     <div class="icon-box gradient-1"><i class="fas fa-book-quran"></i></div>
-                    <h3 data-i18n="feat_quran_title">القرآن الكريم</h3>
-                    <p data-i18n="feat_quran_desc">المصحف كاملاً بخط واضح، مع تلاوات صوتية لأشهر القراء وإمكانية الحفظ والمتابعة.</p>
+                    <h3 data-i18n="feat_quran_title">القرآن الكريم والختمة</h3>
+                    <p data-i18n="feat_quran_desc">المصحف كاملاً مع متابع الختمة اليومية وتحميل التلاوات صوتياً للاستماع بدون إنترنت.</p>
                 </div>
 
                 <!-- Feature 2 -->
                 <div class="feature-card glass reveal delay-200" data-tilt>
                     <div class="card-glow"></div>
                     <div class="icon-box gradient-2"><i class="fas fa-clock"></i></div>
-                    <h3 data-i18n="feat_prayer_title">مواقيت وأذان دقيق</h3>
-                    <p data-i18n="feat_prayer_desc">تنبيهات دقيقة للأذان حتى عند قفل الشاشة أو إغلاق التطبيق على الآيفون والأندرويد والكمبيوتر.</p>
+                    <h3 data-i18n="feat_prayer_title">أذان حقيقي وتنبيهات ذكية</h3>
+                    <p data-i18n="feat_prayer_desc">اختر صوت المؤذّن (مكة، المدينة، العفاسي)، تنبيه قبل الأذان، وإشعار دائم للصلاة القادمة.</p>
                 </div>
 
                 <!-- Feature 3 -->
@@ -289,7 +268,7 @@
             <div class="platform-grid">
                 <!-- iOS Card -->
                 <div class="platform-card glass reveal delay-100">
-                    <div class="card-badge gold-badge">v1.0.7</div>
+                    <div class="card-badge gold-badge">v1.0.9</div>
                     <div class="platform-icon ios-icon"><i class="fab fa-apple"></i></div>
                     <h3 data-i18n="card_ios_title">نسخة الآيفون (iOS IPA)</h3>
                     <p data-i18n="card_ios_desc">نسخة مخصصة لأجهزة iPhone & iPad بصيغة .ipa تدعم الأذان في الخلفية، الشاشة المقفلة، والإشعارات.</p>
@@ -302,7 +281,7 @@
 
                 <!-- Android Card -->
                 <div class="platform-card glass reveal delay-200">
-                    <div class="card-badge green-badge">v1.0.7</div>
+                    <div class="card-badge green-badge">v1.0.9</div>
                     <div class="platform-icon android-icon"><i class="fab fa-android"></i></div>
                     <h3 data-i18n="card_android_title">نسخة الأندرويد (APK)</h3>
                     <p data-i18n="card_android_desc">ملف APK مجاني وبسيط التثبيت لجميع هواتف سامسونج، شاومي، هواوي وبقية أجهزة الأندرويد.</p>
@@ -315,12 +294,12 @@
 
                 <!-- Windows Desktop Card -->
                 <div class="platform-card glass reveal delay-300">
-                    <div class="card-badge blue-badge">Windows EXE</div>
+                    <div class="card-badge blue-badge">Windows v1.0.9</div>
                     <div class="platform-icon windows-icon"><i class="fab fa-windows"></i></div>
                     <h3 data-i18n="card_win_title">تطبيق الكمبيوتر (Windows)</h3>
-                    <p data-i18n="card_win_desc">تطبيق مكتبي كامل ونظيف لنظام الويندوز مع تشغيل تلقائي للأذان وتحديد موقعك باللغة العربية.</p>
+                    <p data-i18n="card_win_desc">واجهة سطح مكتب متجاوبة وسريعة لنظام الويندوز مع قائمة جانبية، المصحف، الأذكار، الختمة، والمساعد الذكي.</p>
                     <div class="card-actions">
-                        <a href="https://github.com/mustafaalhaj/ana-muslim-exe" target="_blank" class="btn btn-outline btn-full">
+                        <a href="https://github.com/mustafaalhaj/ana-muslim-exe" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
                             <i class="fas fa-desktop"></i> <span data-i18n="btn_win_card">تحميل للويندوز (exe / zip)</span>
                         </a>
                     </div>
@@ -352,7 +331,7 @@
                 <!-- FAQ Item iOS IPA Guide -->
                 <div class="accordion-item glass reveal delay-100">
                     <button class="accordion-header active">
-                        <span data-i18n="faq_ios_q">🍏 كيف أقوم بتثبيت نسخة الآيفون (IPA 1.0.7) على هاتفي؟</span>
+                        <span data-i18n="faq_ios_q">🍏 كيف أقوم بتثبيت نسخة الآيفون (IPA 1.0.9) على هاتفي؟</span>
                         <span class="icon-wrapper"><i class="fas fa-plus"></i></span>
                     </button>
                     <div class="accordion-content" style="max-height: 500px; opacity: 1;">
@@ -384,7 +363,7 @@
                     </button>
                     <div class="accordion-content">
                         <div class="content-inner" data-i18n="faq_a2">
-                            التطبيق مجاني 100% لوجه الله تعالى، ولا يحتوي على أي إعلانات مزعجة تعكر صفو العبادة.
+                            التطبيق مجاني 100%، ويعتمد على إعلانات متوازنة لدعم استمراره وتطويره، مع إبقاء صفحات قراءة آيات القرآن الكريم والأذكار والسبحة ومتابع الختمة خالية تماماً من الإعلانات.
                         </div>
                     </div>
                 </div>
@@ -429,7 +408,7 @@
             <div class="modal-header">
                 <div class="modal-icon"><i class="fab fa-apple"></i></div>
                 <div>
-                    <h2 data-i18n="modal_title">دليل تثبيت تطبيق "أنا مسلم" على الآيفون (iOS IPA v1.0.7)</h2>
+                    <h2 data-i18n="modal_title">دليل تثبيت تطبيق "أنا مسلم" على الآيفون (iOS IPA v1.0.9)</h2>
                     <p class="modal-subtitle" data-i18n="modal_subtitle">خطوات بسيطة وسريعة لتثبيت ملف الـ IPA على هاتف الآيفون أو الآيباد</p>
                 </div>
             </div>
@@ -437,7 +416,7 @@
             <div class="modal-body">
                 <div class="alert-box gold-alert">
                     <i class="fas fa-info-circle"></i>
-                    <span data-i18n="modal_alert">نظراً لأن النسخة المحدثة v1.0.7 غير متوفرة على App Store حالياً، يمكنك تثبيتها بأمان على هاتفك خلال 3 دقائق باستخدام برنامج Sideloadly وجهاز الكمبيوتر.</span>
+                    <span data-i18n="modal_alert">نظراً لأن النسخة المحدثة v1.0.9 غير متوفرة على App Store حالياً، يمكنك تثبيتها بأمان على هاتفك خلال 3 دقائق باستخدام برنامج Sideloadly وجهاز الكمبيوتر.</span>
                 </div>
 
                 <!-- Steps Container -->
@@ -447,9 +426,9 @@
                         <div class="step-num">1</div>
                         <div class="step-details">
                             <h3 data-i18n="step1_title">تنزيل ملف التطبيق (Runner.ipa)</h3>
-                            <p data-i18n="step1_desc">قم بتنزيل ملف الـ IPA الخاص بتطبيق "أنا مسلم" الإصدار 1.0.7 وحفظه على جهاز الكمبيوتر الخاص بك.</p>
+                            <p data-i18n="step1_desc">قم بتنزيل ملف الـ IPA الخاص بتطبيق "أنا مسلم" الإصدار 1.0.9 وحفظه على جهاز الكمبيوتر الخاص بك.</p>
                             <a href="https://github.com/mustafaalhaj/-/actions/runs/30224127548" target="_blank" class="btn btn-gold btn-sm margin-top-sm">
-                                <i class="fas fa-download"></i> <span data-i18n="btn_step1_dl">تنزيل ملف Runner.ipa v1.0.7</span>
+                                <i class="fas fa-download"></i> <span data-i18n="btn_step1_dl">تنزيل ملف Runner.ipa v1.0.9</span>
                             </a>
                         </div>
                     </div>

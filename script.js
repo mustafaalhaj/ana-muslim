@@ -5,30 +5,42 @@ document.addEventListener('DOMContentLoaded', () => {
     document.documentElement.dir = 'rtl';
     localStorage.setItem('anamuslim_lang', 'ar');
 
-    // --- Scroll & Reveal ---
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-    // Navbar scroll
-    const header = document.querySelector('.header');
-    if (header) {
-        window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
+    // --- Scroll & Reveal (Lightweight IntersectionObserver) ---
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    } else {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('active'));
     }
 
-    // FAQ Accordions
+    // --- Throttled Passive Navbar Scroll ---
+    const header = document.querySelector('.header');
+    if (header) {
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    header.classList.toggle('scrolled', window.scrollY > 50);
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+    }
+
+    // --- FAQ Accordions ---
     document.querySelectorAll('.accordion-header').forEach(header => {
         header.addEventListener('click', () => {
             const content = header.nextElementSibling;
             const isOpen = header.classList.contains('active');
 
-            // Close others
             document.querySelectorAll('.accordion-header').forEach(h => {
                 if (h !== header && h.classList.contains('active')) {
                     h.classList.remove('active');
@@ -37,7 +49,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
 
-            // Toggle current
             header.classList.toggle('active');
             if (!isOpen) {
                 content.style.opacity = '1';
@@ -51,57 +62,29 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- 3D Tilt for Cards ---
-    const tiltCards = document.querySelectorAll('[data-tilt], .feature-card, .platform-card');
-    tiltCards.forEach(card => {
-        card.addEventListener('mousemove', (e) => {
-            const rect = card.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
+    // --- Lightweight 3D Tilt (Desktop fine-pointer only & reduced-motion aware) ---
+    const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (supportsHover && !prefersReducedMotion) {
+        const tiltCards = document.querySelectorAll('[data-tilt], .feature-card, .platform-card');
+        tiltCards.forEach(card => {
+            let rafPending = false;
+            card.addEventListener('mousemove', (e) => {
+                if (rafPending) return;
+                rafPending = true;
+                window.requestAnimationFrame(() => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * -4;
+                    const rotateY = ((x - rect.width / 2) / (rect.width / 2)) * 4;
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.015)`;
+                    rafPending = false;
+                });
+            }, { passive: true });
 
-            const centerX = rect.width / 2;
-            const centerY = rect.height / 2;
-
-            const rotateX = ((y - centerY) / centerY) * -5;
-            const rotateY = ((x - centerX) / centerX) * 5;
-
-            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
-        });
-
-        card.addEventListener('mouseleave', () => {
-            card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale(1)';
-        });
-    });
-
-    // --- Custom Cursor Logic ---
-    const cursorDot = document.querySelector('[data-cursor-dot]');
-    const cursorOutline = document.querySelector('[data-cursor-outline]');
-
-    if (cursorDot && cursorOutline) {
-        window.addEventListener('mousemove', function (e) {
-            const posX = e.clientX;
-            const posY = e.clientY;
-
-            cursorDot.style.left = `${posX}px`;
-            cursorDot.style.top = `${posY}px`;
-
-            cursorOutline.animate({
-                left: `${posX}px`,
-                top: `${posY}px`
-            }, { duration: 500, fill: "forwards" });
-        });
-
-        const hoverables = document.querySelectorAll('a, button, .feature-card, .platform-card, .accordion-header');
-        hoverables.forEach(el => {
-            el.addEventListener('mouseenter', () => {
-                cursorOutline.style.width = '60px';
-                cursorOutline.style.height = '60px';
-                cursorOutline.style.backgroundColor = 'rgba(255,255,255,0.1)';
-            });
-            el.addEventListener('mouseleave', () => {
-                cursorOutline.style.width = '40px';
-                cursorOutline.style.height = '40px';
-                cursorOutline.style.backgroundColor = 'transparent';
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
             });
         });
     }
@@ -143,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
         `;
         document.body.appendChild(cookieBanner);
-        
+
         const acceptBtn = document.getElementById('accept-cookies-btn');
         if (acceptBtn) {
             acceptBtn.addEventListener('click', () => {

@@ -6,15 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
-    <title>سياسة الخصوصية | أنا مسلم</title>
-    <meta name="description" content="سياسة الخصوصية لتطبيق أنا مسلم. نحن نحترم خصوصيتك ولا نجمع أي بيانات شخصية.">
-    <meta name="keywords" content="سياسة الخصوصية, أنا مسلم, Ana Muslim, خصوصية المستخدم, حماية البيانات, تطبيق إسلامي, privacy policy">
+    <title>سياسة الخصوصية | أنا مسلم - Privacy Policy | Ana Muslim</title>
+    <meta name="description"
+        content="سياسة الخصوصية الرسمية لتطبيق وموقع أنا مسلم (Ana Muslim): توضيح شفاف لاستخدام الموقع، الكاميرا، الإشعارات، إعلانات Google AdMob و AdSense، والمساعد الذكي Google Gemini.">
+    <meta name="keywords"
+        content="سياسة الخصوصية, أنا مسلم, Ana Muslim, خصوصية المستخدم, حماية البيانات, تطبيق إسلامي, Google AdMob, GDPR, privacy policy">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://anamuslim.eu/privacy.html">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://anamuslim.eu/privacy.html">
-    <meta property="og:title" content="سياسة الخصوصية | أنا مسلم">
-    <meta property="og:description" content="سياسة الخصوصية لتطبيق أنا مسلم. نحن نحترم خصوصيتك ولا نجمع أي بيانات شخصية.">
+    <meta property="og:title" content="سياسة الخصوصية | أنا مسلم - Privacy Policy">
+    <meta property="og:description"
+        content="سياسة الخصوصية الرسمية لتطبيق وموقع أنا مسلم (Ana Muslim) المتوافقة مع Google Play و AdMob و GDPR.">
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="assets/icon.jpg">
@@ -42,30 +45,101 @@
 
         .content-card {
             padding: 40px;
-            line-height: 1.8;
+            line-height: 1.9;
+        }
+
+        @media (max-width: 768px) {
+            .content-card {
+                padding: 24px 18px;
+            }
+        }
+
+        .privacy-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            margin-bottom: 28px;
+            border-radius: 14px;
+            background: rgba(15, 194, 192, 0.08);
+            border: 1px solid rgba(15, 194, 192, 0.25);
+            font-size: 0.92rem;
+            color: #d1d5db;
+        }
+
+        .lang-jump {
+            display: flex;
+            gap: 10px;
+        }
+
+        .lang-jump a {
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .lang-jump a:hover {
+            background: var(--primary-color);
+            color: #000;
+            border-color: var(--primary-color);
         }
 
         .content-card h2 {
-            margin-bottom: 20px;
+            margin-top: 28px;
+            margin-bottom: 12px;
             color: var(--primary-color);
+            font-size: 1.35rem;
         }
 
         .content-card p {
-            margin-bottom: 15px;
+            margin-bottom: 14px;
             color: #d1d5db;
-            /* Gray-300 */
         }
 
         .content-card ul {
             list-style-position: inside;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             color: #d1d5db;
         }
 
+        .content-card li {
+            margin-bottom: 8px;
+        }
+
+        .content-card a.policy-link {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        .policy-divider {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            margin: 46px 0;
+        }
+
+        .en-section {
+            direction: ltr;
+            text-align: left;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .en-section h1,
+        .en-section h2 {
+            font-family: 'Inter', sans-serif;
+        }
+
         .last-update {
-            margin-top: 40px;
+            margin-top: 32px;
             font-size: 0.9rem;
-            opacity: 0.7;
+            opacity: 0.75;
         }
     </style>
 
@@ -105,7 +179,7 @@
             <!-- Desktop Nav -->
             <nav class="nav-links desktop-nav">
                 <a href="index.html#features">المميزات</a>
-                <a href="index.html#screenshots">صور التطبيق</a>
+                <a href="index.html#download">التحميل والمنصات</a>
                 <a href="index.html#faq">الأسئلة</a>
             </nav>
 
@@ -119,45 +193,182 @@
     <section class="page-content">
         <div class="container">
             <div class="glass content-card reveal">
-                <h1 style="font-size: 2.5rem; margin-bottom: 30px;">سياسة الخصوصية</h1>
+                <div class="privacy-meta">
+                    <div>
+                        <strong>تطبيق وموقع أنا مسلم (Ana Muslim)</strong> —
+                        معرّف التطبيق: <span dir="ltr">com.alhajmustafaana.anamuslim</span> |
+                        المطوّر: Mustafa Alhaj Mustafa
+                    </div>
+                    <div class="lang-jump">
+                        <a href="#arabic-policy">العربية</a>
+                        <a href="#english-policy">English</a>
+                    </div>
+                </div>
 
-                <h2>1. مقدمة</h2>
-                <p>نحن في فريق "أنا مسلم" نولي اهتماماً بالغاً لخصوصيتك. توضح سياسة الخصوصية هذه كيفية تعاملنا مع
-                    المعلومات عند استخدامك لتطبيقنا.</p>
+                <!-- ================= ARABIC PRIVACY POLICY ================= -->
+                <div id="arabic-policy">
+                    <h1 style="font-size: 2.2rem; margin-bottom: 18px;">سياسة الخصوصية</h1>
+                    <p>توضح سياسة الخصوصية هذه كيفية تعامل تطبيق <strong>«أنا مسلم» (Ana Muslim)</strong> وموقعه الرسمي
+                        <strong>anamuslim.eu</strong> مع الصلاحيات والبيانات والخدمات الخارجية لضمان الشفافية الكاملة
+                        وحماية خصوصية المستخدمين.</p>
 
-                <h2>2. البيانات التي نجمعها</h2>
-                <p>التطبيق لا يقوم بجمع أو تخزين أي بيانات شخصية عن المستخدمين في خوادم خارجية. جميع البيانات التي يتم
-                    معالجتها تبقى على هاتفك الشخصي.</p>
-                <ul>
-                    <li><strong>الموقع الجغرافي:</strong> نستخدم الموقع فقط لحساب مواقيت الصلاة واتجاه القبلة بدقة. لا
-                        يتم مشاركة موقعك مع أي طرف ثالث.</li>
-                </ul>
+                    <h2>1. عدم جمع بيانات حسابات شخصية</h2>
+                    <p>لا يتطلب تطبيق «أنا مسلم» إنشاء حساب أو تسجيل دخول، ولا نقوم بجمع اسمك أو بريدك الإلكتروني أو رقم
+                        هاتفك على خوادم خاصة بنا. تُحفظ تفضيلاتك (مثل الثيم، حجم الخط، آخر آية مقروءة، عدّاد الأذكار
+                        والتسبيح، وسجل المحادثة) محلياً على جهازك فقط، ويمكنك حذفها في أي وقت عبر مسح بيانات التطبيق أو
+                        إزالته.</p>
 
-                <h2>3. الإعلانات وملفات تعريف الارتباط (Cookies)</h2>
-                <p>يستخدم موقعنا خدمة <strong>Google AdSense</strong> لعرض الإعلانات:</p>
-                <ul>
-                    <li>يستخدم مورّدو الأطراف الثالثة، بمن فيهم Google، ملفات تعريف الارتباط (Cookies) لعرض الإعلانات بناءً على زيارات المستخدم السابقة لموقعنا أو لمواقع أخرى على الويب.</li>
-                    <li>تُتيح ملفات تعريف الارتباط الخاصة بالإعلانات لشركة Google وشريكاتها عرض الإعلانات للمستخدمين استناداً إلى زياراتهم لموقعنا و/أو لمواقع أخرى عبر الإنترنت.</li>
-                    <li>يمكن للمستخدمين إلغاء الاشتراك في الإعلانات المخصّصة عن طريق الانتقال إلى <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" style="color: var(--primary-color);">إعدادات الإعلانات من Google</a>.</li>
-                </ul>
+                    <h2>2. الأذونات وبيانات الجهاز المستخدمة</h2>
+                    <ul>
+                        <li><strong>الموقع الجغرافي (GPS):</strong> يُستخدم فقط لحساب مواقيت الصلاة بدقة وتحديد اتجاه
+                            القبلة وعرض اسم مدينتك. لا نبيع موقعك الجغرافي ولا نخزّنه على خوادم خاصة بنا.</li>
+                        <li><strong>الكاميرا ومستشعرات الحركة والبوصلة:</strong> تُستخدم الكاميرا حصراً داخل ميزة «القبلة
+                            بالواقع المعزز (AR)» لعرض اتجاه القبلة مباشرة على الشاشة، ولا يتم التقاط أو حفظ أو رفع أي
+                            صور أو مقاطع فيديو مطلقاً.</li>
+                        <li><strong>الإشعارات والمنبّه الدقيق:</strong> تُستخدم محلياً على جهازك لإرسال تنبيهات أوقات
+                            الصلاة والأذان والمناسبات الهجرية.</li>
+                    </ul>
 
-                <h2>4. الأذونات المطلوبة</h2>
-                <p>قد يطلب التطبيق الأذونات التالية ليعمل بشكل صحيح:</p>
-                <ul>
-                    <li>الوصول للموقع: لحساب المواقيت والقبلة.</li>
-                    <li>التنبيهات: لإرسال إشعارات الأذان.</li>
-                </ul>
+                    <h2>3. الإعلانات (Google AdMob في التطبيق و Google AdSense في الموقع)</h2>
+                    <p>لإبقاء التطبيق والموقع مجانيَّين للجميع، نستخدم خدمات Google الإعلانية بالضوابط التالية:</p>
+                    <ul>
+                        <li><strong>داخل التطبيق (Google AdMob):</strong> تُعرض إعلانات بانر وإعلانات بينية متوازنة في
+                            واجهات التطبيق، مع إبقاء شاشات قراءة آيات القرآن الكريم والأذكار والسبحة ومتابع الختمة والبث
+                            المباشر للحرمين خالية تماماً من الإعلانات، وبضبط تصنيف المحتوى الإعلاني على المستوى العام
+                            المناسب للعائلات (G).
+                        </li>
+                        <li><strong>معرّف الإعلانات (Advertising ID / AD_ID):</strong> قد تستخدم Google وشركاؤها معرّف
+                            الإعلانات وبيانات الجهاز والتشخيصات التقنية لعرض إعلانات مخصصة أو غير مخصصة ومنع الاحتيال
+                            الإعلاني.</li>
+                        <li><strong>موافقة الخصوصية الأوروبية (GDPR / UMP):</strong> للمستخدمين في المنطقة الاقتصادية
+                            الأوروبية (EEA) والمملكة المتحدة، يتم طلب الموافقة قبل عرض الإعلانات عبر منصة <strong>Google
+                                UMP</strong>، ويمكن تعديل تفضيلات الإعلانات لاحقاً من داخل إعدادات التطبيق.</li>
+                        <li><strong>في الموقع الإلكتروني (Google AdSense):</strong> يستخدم موقع <strong>anamuslim.eu</strong>
+                            ملفات تعريف الارتباط (Cookies) لعرض الإعلانات عبر Google AdSense. يمكنك إلغاء الاشتراك في
+                            الإعلانات المخصّصة عبر <a href="https://www.google.com/settings/ads" target="_blank"
+                                rel="noopener noreferrer" class="policy-link">إعدادات إعلانات Google</a> والاطلاع على
+                            <a href="https://policies.google.com/technologies/ads" target="_blank"
+                                rel="noopener noreferrer" class="policy-link">سياسة إعلانات Google</a>.</li>
+                    </ul>
 
-                <h2>5. تغييرات على هذه السياسة</h2>
-                <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تغييرات هنا.</p>
+                    <h2>4. الخدمات الخارجية (Third-Party Services)</h2>
+                    <p>يستعين التطبيق والموقع بالخدمات الموثوقة التالية لتشغيل الميزات المتصلة بالإنترنت:</p>
+                    <ul>
+                        <li><strong>Google Gemini AI:</strong> تُرسل نصوص الأسئلة التي تكتبها في «المساعد الذكي» إلى
+                            واجهة Google Gemini API لتوليد الإجابة؛ يُرجى عدم إدخال أي معلومات شخصية أو حساسة داخل
+                            المحادثة.</li>
+                        <li><strong>AlQuran Cloud API و mp3quran.net:</strong> لجلب نصوص القرآن الكريم والترجمات
+                            والتلاوات الصوتية.</li>
+                        <li><strong>AlAdhan API (في تطبيق الويب):</strong> لجلب مواقيت الصلاة والتاريخ الهجري في نسخة
+                            الويب.</li>
+                        <li><strong>YouTube:</strong> لعرض البث المباشر للحرمين الشريفين (تخضع لسياسة خصوصية Google /
+                            YouTube).</li>
+                        <li><strong>Google AdMob و Google AdSense:</strong> لعرض الإعلانات (<a
+                                href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+                                class="policy-link">سياسة خصوصية Google</a>).</li>
+                    </ul>
 
-                <h2>6. اتصل بنا</h2>
-                <p>إذا كان لديك أي أسئلة حول سياسة الخصوصية، يمكنك التواصل معنا عبر البريد الإلكتروني: <a
-                        href="mailto:contact@anamuslim.app"
-                        style="color: var(--primary-color);">mustafa963alhaj@gmail.com</a></p>
+                    <h2>5. خصوصية الأطفال</h2>
+                    <p>التطبيق مناسب لجميع الأعمار، ولا يجمع عمداً أي بيانات تعريف شخصية من الأطفال دون سن 13 عاماً، كما
+                        تُضبط إعلانات التطبيق على تصنيف المحتوى العام المناسب للجميع (G).</p>
 
-                <div class="last-update">
-                    آخر تحديث: 11 سبتمبر 2026
+                    <h2>6. أمان البيانات والتعديلات</h2>
+                    <p>تتم جميع الاتصالات الشبكية عبر بروتوكول HTTPS المشفّر. قد نقوم بتحديث سياسة الخصوصية هذه عند
+                        إضافة ميزات جديدة أو تغيّر متطلبات المتاجر، وسيظهر تاريخ آخر تحديث في هذه الصفحة.</p>
+
+                    <h2>7. تواصل معنا</h2>
+                    <p>لأي استفسار أو طلب يتعلق بسياسة الخصوصية أو بياناتك، يمكنك التواصل مع مطوّر التطبيق عبر:</p>
+                    <ul>
+                        <li>البريد الإلكتروني: <a href="mailto:mustafa963alhaj@gmail.com"
+                                class="policy-link">mustafa963alhaj@gmail.com</a></li>
+                        <li>إنستغرام: <a href="https://www.instagram.com/mustafa.alhaj.mustafa/" target="_blank"
+                                rel="noopener noreferrer" class="policy-link">@mustafa.alhaj.mustafa</a></li>
+                    </ul>
+
+                    <div class="last-update">آخر تحديث: 27 نوفمبر 2026</div>
+                </div>
+
+                <hr class="policy-divider">
+
+                <!-- ================= ENGLISH PRIVACY POLICY ================= -->
+                <div id="english-policy" class="en-section" lang="en" dir="ltr">
+                    <h1 style="font-size: 2rem; margin-bottom: 18px;">Privacy Policy — Ana Muslim</h1>
+                    <p>This Privacy Policy explains how the <strong>Ana Muslim</strong> mobile application
+                        (<code>com.alhajmustafaana.anamuslim</code>) and its official website
+                        <strong>anamuslim.eu</strong> handle permissions, data, and third-party services.</p>
+
+                    <h2>1. No Personal Accounts Collected</h2>
+                    <p>Ana Muslim does not require account registration or login, and we do not collect your name, email
+                        address, or phone number on our own servers. App preferences (theme, font size, last read verse,
+                        Tasbih/Adhkar counters, and AI chat history) are stored locally on your device and can be
+                        deleted at any time by clearing app data or uninstalling the app.</p>
+
+                    <h2>2. Permissions &amp; Device Data</h2>
+                    <ul>
+                        <li><strong>Location (GPS):</strong> Used solely to calculate accurate prayer times, Qibla
+                            direction, and city display. Location data is not sold or stored on our servers.</li>
+                        <li><strong>Camera &amp; Motion/Compass Sensors:</strong> Camera access is used exclusively for
+                            the AR Qibla live overlay. No photos or videos are ever captured, saved, or uploaded.</li>
+                        <li><strong>Notifications &amp; Exact Alarms:</strong> Used locally on your device to deliver
+                            prayer time (Adhan) and Hijri calendar reminders.</li>
+                    </ul>
+
+                    <h2>3. Advertising (Google AdMob &amp; Google AdSense)</h2>
+                    <ul>
+                        <li><strong>Mobile App (Google AdMob):</strong> The app displays balanced banner and
+                            interstitial ads across app screens (while keeping Quran verse reading, Adhkar, Tasbih,
+                            Khatmah tracker, and Live Stream screens completely ad-free) with General Audiences (G)
+                            content rating.</li>
+                        <li><strong>Advertising ID (AD_ID):</strong> Google and its partners may use your device
+                            Advertising ID and diagnostic signals to serve personalized or non-personalized ads and
+                            prevent fraud.</li>
+                        <li><strong>GDPR / Google UMP Consent:</strong> Users in the EEA and UK are shown a Google UMP
+                            consent form and may update their ad privacy preferences at any time from the app's Settings
+                            or Privacy Policy screen.</li>
+                        <li><strong>Website (Google AdSense):</strong> <strong>anamuslim.eu</strong> uses Google AdSense
+                            and cookies to serve ads. You can manage or opt out of personalized advertising via
+                            <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer"
+                                class="policy-link">Google Ads Settings</a> and review
+                            <a href="https://policies.google.com/technologies/ads" target="_blank"
+                                rel="noopener noreferrer" class="policy-link">Google Advertising Policies</a>.
+                        </li>
+                    </ul>
+
+                    <h2>4. Third-Party Services</h2>
+                    <ul>
+                        <li><strong>Google Gemini AI:</strong> Text prompts entered in the in-app AI Assistant are sent
+                            to Google Gemini API to generate responses. Please avoid entering sensitive personal
+                            information in chat messages.</li>
+                        <li><strong>AlQuran Cloud API &amp; mp3quran.net:</strong> Quran text, translations, and audio
+                            recitations.</li>
+                        <li><strong>AlAdhan API (Web App):</strong> Prayer times and Hijri calendar data on
+                            anamuslim.eu.</li>
+                        <li><strong>YouTube:</strong> Live broadcasts from Makkah and Madinah (governed by Google /
+                            YouTube Privacy Policy).</li>
+                        <li><strong>Google AdMob &amp; Google AdSense:</strong> Advertising services (<a
+                                href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+                                class="policy-link">Google Privacy Policy</a>).</li>
+                    </ul>
+
+                    <h2>5. Children's Privacy</h2>
+                    <p>Ana Muslim is suitable for all ages and does not knowingly collect personally identifiable
+                        information from children under 13. Mobile ads are configured for General Audiences (G).</p>
+
+                    <h2>6. Data Security &amp; Policy Updates</h2>
+                    <p>All network requests use encrypted HTTPS connections. We may update this policy as features or
+                        store requirements evolve; the latest revision date is displayed below.</p>
+
+                    <h2>7. Contact Us</h2>
+                    <p>If you have any questions regarding this Privacy Policy or your data, please contact the
+                        developer (Mustafa Alhaj Mustafa):</p>
+                    <ul>
+                        <li>Email: <a href="mailto:mustafa963alhaj@gmail.com"
+                                class="policy-link">mustafa963alhaj@gmail.com</a></li>
+                        <li>Instagram: <a href="https://www.instagram.com/mustafa.alhaj.mustafa/" target="_blank"
+                                rel="noopener noreferrer" class="policy-link">@mustafa.alhaj.mustafa</a></li>
+                    </ul>
+
+                    <div class="last-update">Last updated: November 27, 2026</div>
                 </div>
             </div>
         </div>
@@ -176,7 +387,7 @@
                     <span>تابعنا على إنستغرام</span> <i class="fab fa-instagram"></i>
                 </a>
             </div>
-            <p class="copyright">© 2025 – تطبيق أنا مسلم. جميع الحقوق محفوظة. Mustafa Alhaj Mustafa</p>
+            <p class="copyright">© 2026 – تطبيق أنا مسلم. جميع الحقوق محفوظة. Mustafa Alhaj Mustafa</p>
             <p class="disclaimer">هذا التطبيق لا يقدّم فتاوى شخصية، ويُنصح دائماً بالرجوع إلى أهل العلم.</p>
         </div>
     </footer>
