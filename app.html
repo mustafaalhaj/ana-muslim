@@ -223,7 +223,7 @@
             width: 260px;
             height: 260px;
             border-radius: 50%;
-            border: 4px border-dashed rgba(15, 194, 192, 0.4);
+            border: 4px dashed rgba(15, 194, 192, 0.4);
             background: radial-gradient(circle, rgba(15, 23, 42, 0.9) 0%, rgba(2, 6, 23, 1) 100%);
             margin: 30px auto;
             position: relative;
@@ -509,8 +509,8 @@
 
                     <!-- Search Box -->
                     <div class="search-quran-box">
-                        <input type="text" id="quran-search-input" class="search-input-quran" placeholder="ابحث في أي آية أو كلمة بالقرآن الكريم..." onkeyup="searchQuranVerses(this.value)">
-                        <button class="btn btn-primary btn-sm"><i class="fas fa-search"></i> بحث</button>
+                        <input type="text" id="quran-search-input" class="search-input-quran" placeholder="ابحث في أي آية أو كلمة بالقرآن الكريم..." oninput="searchQuranVerses(this.value)">
+                        <button class="btn btn-primary btn-sm" onclick="searchQuranVerses(document.getElementById('quran-search-input').value)"><i class="fas fa-search"></i> بحث</button>
                     </div>
 
                     <!-- Surah Verses Box -->
@@ -619,7 +619,7 @@
     <!-- City Selection Modal -->
     <div id="app-city-modal" class="app-modal">
         <div class="app-modal-box">
-            <h3 style="color: var(--text-white); font-size: 1.3rem; margin-bottom: 15px; text-align: center;">اختر المدينتك</h3>
+            <h3 style="color: var(--text-white); font-size: 1.3rem; margin-bottom: 15px; text-align: center;">اختر مدينتك</h3>
             <p style="color: var(--text-muted); font-size: 0.85rem; text-align: center;">اختر المدينة لحساب مواقيت الصلاة بدقة فائقة:</p>
 
             <div class="city-btn-list">
@@ -735,11 +735,18 @@
         }
 
         function searchQuranVerses(query) {
-            if (!query.trim()) return;
             const container = document.getElementById('verses-display-box');
             const items = container.querySelectorAll('.verse-item');
+            const q = (query || '').trim();
+            if (!q) {
+                items.forEach(item => {
+                    item.style.display = 'block';
+                    item.style.background = '';
+                });
+                return;
+            }
             items.forEach(item => {
-                if (item.textContent.includes(query)) {
+                if (item.textContent.includes(q)) {
                     item.style.display = 'block';
                     item.style.background = 'rgba(15, 194, 192, 0.1)';
                 } else {
